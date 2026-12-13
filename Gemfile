@@ -42,7 +42,7 @@ gem "thruster", require: false
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
 # NOTE: image_processing/vips requires libvips >= 8.13; this system has an older one.
 # We use ImageMagick (installed in the system) via mini_magick instead.
-gem "mini_magick", "~> 5.0"
+gem "mini_magick", "~> 5.4"
 
 # Authentication
 gem "devise", "~> 4.9"
